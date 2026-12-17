@@ -3,8 +3,6 @@
   "version": "0.3.3",
   "description": "RunAPI Midjourney skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/midjourney/SKILL.md"
-    }
+    "./skills/midjourney"
   ]
 }
