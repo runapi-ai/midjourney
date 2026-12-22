@@ -13,7 +13,7 @@ Use Midjourney through the RunAPI CLI for one-off image generation, image editin
 
 ## Variants
 
-- V8.1 text to image: generate an image grid from a text prompt with `runapi midjourney text-to-image`.
+- V8.1 and V8.2 text to image: generate an image grid from a text prompt with `runapi midjourney text-to-image`.
 - Image editing: transform a source image with a prompt using `runapi midjourney edit-image`.
 - Image to video: animate a source image with `runapi midjourney image-to-video`.
 - First-video extension: continue the first video from an account-owned completed image-to-video task with `runapi midjourney extend-video`.
